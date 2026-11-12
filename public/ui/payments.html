@@ -1,0 +1,566 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet"/><style>@layer base{html,body{width:100vw;margin:0;padding:0;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { colors: { "surface-container-high": "#e9e8e3", "primary-fixed-dim": "#9dd2bc", "secondary-fixed": "#d9e6dc", "error-container": "#ffdad6", "surface-container-highest": "#e3e3de", "primary": "#003527", "on-secondary": "#ffffff", "on-tertiary-fixed-variant": "#624000", "on-secondary-container": "#5b675f", "background": "#faf9f4", "tertiary-container": "#5e3d00", "on-primary-fixed": "#002117", "surface-container": "#efeee9", "inverse-primary": "#9dd2bc", "on-primary": "#ffffff", "surface": "#faf9f4", "surface-dim": "#dbdad5", "surface-variant": "#e3e3de", "secondary-fixed-dim": "#bdcac0", "tertiary-fixed-dim": "#feba52", "on-primary-fixed-variant": "#1b4f3f", "surface-bright": "#faf9f4", "inverse-surface": "#30312e", "on-error": "#ffffff", "tertiary-fixed": "#ffddb2", "secondary": "#556159", "outline": "#707974", "on-primary-container": "#87bba7", "inverse-on-surface": "#f2f1ec", "on-error-container": "#93000a", "on-tertiary-fixed": "#291800", "outline-variant": "#c0c9c3", "on-tertiary-container": "#e5a53f", "on-surface-variant": "#404945", "on-tertiary": "#ffffff", "on-secondary-fixed": "#131e18", "primary-container": "#174c3c", "secondary-container": "#d9e6dc", "error": "#ba1a1a", "surface-container-low": "#f5f4ef", "surface-container-lowest": "#ffffff", "primary-fixed": "#b8eed8", "on-surface": "#1b1c19", "surface-tint": "#356856", "on-background": "#1b1c19", "tertiary": "#412900", "on-secondary-fixed-variant": "#3e4942" }, borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, spacing: { "space-lg": "1.25rem", "space-xs": "0.25rem", "gutter-desktop": "1.5rem", "gutter": "1rem", "space-sm": "0.5rem", "space-md": "0.75rem", "margin": "1rem", "space-xl": "2rem", "margin-desktop": "2rem" }, fontFamily: { "label-sm": ["Inter"], "label-md": ["Inter"], "body-md": ["Inter"], "body-lg": ["Inter"], "headline-md": ["Inter"], "display-lg-mobile": ["Inter"], "title-sm": ["Inter"], "display-lg": ["Inter"], "headline-lg": ["Inter"], "body-sm": ["Inter"], "currency-md": ["Inter"], "currency-lg": ["Inter"] }, fontSize: { "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.04em", "fontWeight": "600" }], "label-md": ["13px", { "lineHeight": "18px", "fontWeight": "500" }], "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }], "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }], "headline-md": ["20px", { "lineHeight": "28px", "letterSpacing": "-0.015em", "fontWeight": "600" }], "display-lg-mobile": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.02em", "fontWeight": "700" }], "title-sm": ["16px", { "lineHeight": "24px", "letterSpacing": "-0.01em", "fontWeight": "600" }], "display-lg": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.025em", "fontWeight": "700" }], "headline-lg": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.02em", "fontWeight": "600" }], "body-sm": ["12px", { "lineHeight": "16px", "fontWeight": "400" }], "currency-md": ["16px", { "lineHeight": "20px", "letterSpacing": "-0.01em", "fontWeight": "600" }], "currency-lg": ["24px", { "lineHeight": "28px", "letterSpacing": "-0.02em", "fontWeight": "700" }] } } } }</script><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface font-body-md text-body-md text-on-surface flex flex-col min-h-screen"><header class="fixed top-0 w-full z-50 pt-safe bg-surface/80 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-16 px-gutter flex items-center justify-between"><div class="flex items-center gap-space-sm"><h1 class="font-headline-md text-headline-md text-primary tracking-tight">Payments</h1></div><div class="flex items-center gap-space-sm"><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="flex-1 flex flex-col relative w-full pt-16 pb-24 bg-surface px-gutter"><div class="flex flex-col w-full pb-8">
+<!-- Top Intro & Micro Delight -->
+<div class="flex flex-col gap-1 mb-5">
+<div class="flex items-center justify-between">
+<span class="font-headline-md text-headline-md text-primary tracking-tight">Payments & Utang</span>
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-primary-container animate-pulse"></span>
+        Live Stream Sync: On
+      </span>
+</div>
+<p class="font-body-md text-body-md text-secondary">
+      Monitor collections, GCash slips, and outstanding customer utang.
+    </p>
+</div>
+<!-- Financial Summary Bento Grid (No Borders, Depth via Contrast) -->
+<div class="grid grid-cols-1 gap-3 mb-5">
+<!-- Primary Collection Card -->
+<div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm flex flex-col gap-3">
+<div class="flex items-start justify-between">
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-secondary">Total Collections</span>
+<div class="flex items-baseline gap-2 mt-0.5">
+<span class="font-currency-lg text-currency-lg text-primary">₱32,500</span>
+<span class="font-label-sm text-label-sm px-2 py-0.5 rounded-full bg-primary-fixed text-on-primary-fixed-variant">
+              71% Collected
+            </span>
+</div>
+</div>
+<div class="w-10 h-10 rounded-full bg-secondary-fixed flex items-center justify-center text-primary-container">
+<span class="material-symbols-outlined text-[22px]">account_balance_wallet</span>
+</div>
+</div>
+<!-- Linear Micro Progress Bar -->
+<div class="w-full bg-surface-container-high h-2 rounded-full overflow-hidden">
+<div class="bg-primary-container h-full rounded-full transition-all duration-500" style="width: 71%;"></div>
+</div>
+<!-- Split Payment Types -->
+<div class="grid grid-cols-2 gap-2 pt-1">
+<div class="bg-surface-container-low rounded-lg p-2.5 flex items-center gap-2.5">
+<div class="w-7 h-7 rounded-full bg-surface-container-highest flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[16px]">payments</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-label-sm text-label-sm text-secondary">Cash In Hand</span>
+<span class="font-title-sm text-title-sm text-on-surface">₱7,700</span>
+</div>
+</div>
+<div class="bg-surface-container-low rounded-lg p-2.5 flex items-center gap-2.5">
+<div class="w-7 h-7 rounded-full bg-secondary-fixed flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[16px]">qr_code_2</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-label-sm text-label-sm text-secondary">GCash Verified</span>
+<span class="font-title-sm text-title-sm text-on-surface">₱24,800</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Outstanding Utang Alert Card -->
+<div class="bg-error-container text-on-error-container p-space-lg rounded-xl flex items-center justify-between shadow-sm">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-surface-container-lowest flex items-center justify-center text-error">
+<span class="material-symbols-outlined text-[22px]">pending_actions</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-error">Total Outstanding Utang</span>
+<span class="font-currency-lg text-currency-lg text-on-error-container">₱13,300</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Spread across 14 live claims</span>
+</div>
+</div>
+<button class="p-2 rounded-full bg-surface-container-lowest/80 text-on-surface hover:bg-surface-container-lowest transition-colors" onclick="document.getElementById('search-input').focus();" title="Review utang orders">
+<span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- Filter Pills Tab Bar -->
+<div class="flex items-center gap-2 p-1 bg-surface-container-high rounded-xl mb-4">
+<button class="flex-1 py-2 px-3 rounded-lg font-label-md text-label-md flex items-center justify-center gap-2 bg-surface-container-lowest text-primary shadow-sm transition-all" id="tab-unpaid" onclick="switchTab('unpaid')">
+<span class="w-2 h-2 rounded-full bg-error animate-ping"></span>
+<span>Unpaid</span>
+<span class="px-1.5 py-0.2 bg-error-container text-on-error-container rounded-full font-label-sm text-label-sm">14</span>
+</button>
+<button class="flex-1 py-2 px-3 rounded-lg font-label-md text-label-md flex items-center justify-center gap-2 text-secondary hover:text-primary transition-all" id="tab-paid" onclick="switchTab('paid')">
+<span>Paid / Cleared</span>
+<span class="px-1.5 py-0.2 bg-surface-container text-on-surface-variant rounded-full font-label-sm text-label-sm">42</span>
+</button>
+</div>
+<!-- Search and Quick Filter Input -->
+<div class="relative w-full mb-4">
+<span class="material-symbols-outlined absolute left-3.5 top-1/2 -translate-y-1/2 text-outline text-[20px]">search</span>
+<input class="w-full pl-10 pr-10 py-2.5 bg-surface-container-lowest rounded-lg font-body-md text-body-md text-on-surface placeholder:text-outline focus:outline-none focus:ring-2 focus:ring-primary-container shadow-sm" id="search-input" placeholder="Search customer name, batch, or GCash ref..." type="text"/>
+<button class="absolute right-3 top-1/2 -translate-y-1/2 text-outline hover:text-on-surface p-1" onclick="document.getElementById('search-input').value=''; filterList();">
+<span class="material-symbols-outlined text-[18px]">cancel</span>
+</button>
+</div>
+<!-- UNPAID CLAIMS LIST -->
+<div class="flex flex-col gap-3.5" id="unpaid-list">
+<!-- Urgent Unpaid Card: Angela Reyes -->
+<div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm flex flex-col gap-3 order-card" data-name="angela reyes batch 14">
+<div class="flex items-start justify-between gap-2">
+<div class="flex items-center gap-3">
+<div class="relative">
+<img class="w-11 h-11 rounded-full object-cover bg-surface-container-high" data-alt="Warm circular portrait photo of a Filipino young woman wearing a chic vintage aesthetic linen shirt outdoors with soft natural golden hour lighting, cinematic profile" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD8DqOYIUHidC08G9njf4pyOmN76xiB5eSE4n4dK2CH8rR7lyNUz3V4WBj8hOm7mabxkHTDLVE4CQmAjbW7M20iZcLRyHnYtMhZ_C_Hn3Z2_i8Pha5AR6kU_qWLk90kF4o8aqnw79KULc2u4s0u_rfInCfdGXqY385-mGDpYVEoqW6yAyDpq0k3tp42cZbOLAzK6unAArGh1uxpwyd5QVnOBgPUMHhqGMrH3lXNSka1"/>
+<span class="absolute -bottom-1 -right-1 w-4 h-4 rounded-full bg-error flex items-center justify-center text-on-error text-[10px] font-bold">!</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-title-sm text-title-sm text-on-surface truncate">Angela Reyes</span>
+<span class="font-body-sm text-body-sm text-secondary truncate">@angela.reyes_thrift • <span class="text-primary font-medium">Batch #14 - Korean Knit</span></span>
+</div>
+</div>
+<span class="px-2.5 py-1 rounded-full bg-error-container text-on-error-container font-label-sm text-label-sm flex items-center gap-1 shrink-0">
+<span class="w-1.5 h-1.5 rounded-full bg-error"></span>
+          Unpaid
+        </span>
+</div>
+<!-- Order Breakup Pill Box -->
+<div class="bg-surface-container-low rounded-lg p-3 flex flex-col gap-1.5">
+<div class="flex justify-between items-center font-body-sm text-body-sm">
+<span class="text-secondary">3 Live Mined Items + Lalamove (₱120)</span>
+<span class="text-on-surface font-semibold">₱1,970</span>
+</div>
+<div class="flex justify-between items-center font-body-sm text-body-sm">
+<span class="text-secondary">Paid so far: ₱0</span>
+<span class="font-currency-md text-currency-md text-error">Balance: ₱1,970</span>
+</div>
+<div class="flex items-center gap-1 font-body-sm text-body-sm text-outline mt-0.5">
+<span class="material-symbols-outlined text-[14px]">history</span>
+<span>Last claim: Today, 8:42 PM (12 mins ago)</span>
+</div>
+</div>
+<!-- Action Buttons -->
+<div class="flex items-center gap-2 pt-1">
+<button class="flex-1 py-2.5 px-3 rounded-lg bg-primary-container text-on-primary font-label-md text-label-md flex items-center justify-center gap-1.5 active:scale-95 transition-transform shadow-sm" onclick="openPaymentDrawer('TL-1042', 'Angela Reyes', '1970', 'Batch #14 - Korean Knit', 'Lalamove')">
+<span class="material-symbols-outlined text-[18px]">add_card</span>
+          Record Payment
+        </button>
+<button class="py-2.5 px-3 rounded-lg bg-secondary-fixed text-on-secondary-fixed font-label-md text-label-md flex items-center justify-center gap-1 active:scale-95 transition-transform" onclick="copyReminder('Angela Reyes', '₱1,970', 'Batch #14')" title="Copy messenger reminder text">
+<span class="material-symbols-outlined text-[18px]">content_copy</span>
+          Remind
+        </button>
+</div>
+</div>
+<!-- Partial Payment Card: Christine Dela Cruz -->
+<div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm flex flex-col gap-3 order-card" data-name="christine dela cruz batch 14">
+<div class="flex items-start justify-between gap-2">
+<div class="flex items-center gap-3">
+<img class="w-11 h-11 rounded-full object-cover bg-surface-container-high" data-alt="Portrait of a friendly Southeast Asian female thrift shopper smiling in a casual vintage sweater, warm studio lighting with soft olive and beige background accents" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCDjDavj0epMX6w3si6FKxj4-sQgnPSWggDMyvuDv2CBhx9P9qmcKjlzJvOFCYseVuPz_iifTHpD6aJ-sIAuXNUADe6T8LTxLrpeiyEa5xy50RIK9uw2bInrc8Y8PKYHuG2L8yLvYuDJQZZ0yMIhHxPmpZyx-VYYf7Vh0_Zq86mRTLuuvDdMxo9Rrt6L5aD1WVl3wfPH4X15PHI15yTYg_O_-c7ok_tyogIaIGF9aXR"/>
+<div class="flex flex-col min-w-0">
+<span class="font-title-sm text-title-sm text-on-surface truncate">Christine Dela Cruz</span>
+<span class="font-body-sm text-body-sm text-secondary truncate">@tin_delacruz • <span class="text-primary font-medium">Batch #14</span></span>
+</div>
+</div>
+<span class="px-2.5 py-1 rounded-full bg-tertiary-fixed text-on-tertiary-fixed-variant font-label-sm text-label-sm flex items-center gap-1 shrink-0">
+<span class="material-symbols-outlined text-[14px]">hourglass_top</span>
+          Partial DP
+        </span>
+</div>
+<!-- Financial detail block -->
+<div class="bg-surface-container-low rounded-lg p-3 flex flex-col gap-1.5">
+<div class="flex justify-between items-center font-body-sm text-body-sm">
+<span class="text-secondary">2 items + J&T Express (₱150)</span>
+<span class="text-on-surface font-semibold">₱1,350 Total</span>
+</div>
+<div class="flex items-center justify-between font-body-sm text-body-sm">
+<span class="text-primary-container font-medium flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px] text-primary">check_circle</span>
+            DP: ₱500 (Ref #9921)
+          </span>
+<span class="font-currency-md text-currency-md text-tertiary-container font-semibold">Remaining: ₱850</span>
+</div>
+<span class="font-label-sm text-label-sm text-outline">Status: ₱850 Utang Due Before Shipping</span>
+</div>
+<!-- Actions -->
+<div class="flex items-center gap-2 pt-1">
+<button class="flex-1 py-2.5 px-3 rounded-lg bg-primary-container text-on-primary font-label-md text-label-md flex items-center justify-center gap-1.5 active:scale-95 transition-transform shadow-sm" onclick="openPaymentDrawer('TL-1043', 'Christine Dela Cruz', '850', 'Batch #14', 'J&T Express')">
+<span class="material-symbols-outlined text-[18px]">price_check</span>
+          Settle Balance
+        </button>
+<button class="py-2.5 px-3 rounded-lg bg-secondary-fixed text-on-secondary-fixed font-label-md text-label-md flex items-center justify-center gap-1 active:scale-95 transition-transform" onclick="showToast('GCash QR Link copied with ₱850 pre-filled!')">
+<span class="material-symbols-outlined text-[18px]">qr_code</span>
+          Send QR
+        </button>
+</div>
+</div>
+<!-- Steal Warning Card: Nicole Garcia -->
+<div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm flex flex-col gap-3 order-card" data-name="nicole garcia carhartt pants">
+<div class="flex items-start justify-between gap-2">
+<div class="flex items-center gap-3">
+<img class="w-11 h-11 rounded-full object-cover bg-surface-container-high" data-alt="Close-up portrait of a trendy Filipina reseller with subtle retro sunglasses, clean urban Manila background with lush greenery" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD0-SSB7tDl8NrhQLYqkz6_KDt-_N9LhN9ESTQb_r7LFrwDUkqagHv0FUKtBQyzQUpX1hgsX2yW9iTb15k23VZ2BtnOhXxaCwD1YtIQY0fT6eZiRZXSl6V-8OaFxNe4PK0IZUGiwB9lZ2xCbD7PwHcamSSS0dGX_B5RJ6bkNxiAAsFGJB-TJwAxdq7dPkEiyDEKly5OnLCvbr5Z2eaz-gyH4XNoX3hOEVyQq2gqghHA"/>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-1.5">
+<span class="font-title-sm text-title-sm text-on-surface truncate">Nicole Garcia</span>
+<span class="w-2 h-2 rounded-full bg-error"></span>
+</div>
+<span class="font-body-sm text-body-sm text-secondary truncate">@nicole_g_style • Batch #14</span>
+</div>
+</div>
+<span class="px-2.5 py-1 rounded-full bg-error-container text-on-error-container font-label-sm text-label-sm flex items-center gap-1 shrink-0 animate-pulse">
+<span class="material-symbols-outlined text-[14px]">timer</span>
+          2h left to Steal
+        </span>
+</div>
+<div class="bg-surface-container-low rounded-lg p-3 flex flex-col gap-1">
+<div class="flex justify-between items-center font-body-sm text-body-sm">
+<span class="text-on-surface font-medium">Carhartt Double-Knee Work Pants</span>
+<span class="font-currency-md text-currency-md text-primary font-semibold">₱850</span>
+</div>
+<p class="font-body-sm text-body-sm text-secondary">
+          3 waitlist miners waiting in chat: @kyle_ukay, @bea_vintage, @mark_d
+        </p>
+</div>
+<div class="flex items-center gap-2 pt-1">
+<button class="flex-1 py-2.5 px-3 rounded-lg bg-primary-container text-on-primary font-label-md text-label-md flex items-center justify-center gap-1.5 active:scale-95 transition-transform shadow-sm" onclick="openPaymentDrawer('TL-1044', 'Nicole Garcia', '850', 'Batch #14', 'Flash Express')">
+<span class="material-symbols-outlined text-[18px]">check</span>
+          Record Payment
+        </button>
+<button class="py-2.5 px-3 rounded-lg bg-error-container text-on-error-container font-label-md text-label-md flex items-center justify-center gap-1 active:scale-95 transition-transform" onclick="passToSteal('Nicole Garcia', 'Carhartt Pants')">
+<span class="material-symbols-outlined text-[18px]">gavel</span>
+          Pass to Steal
+        </button>
+</div>
+</div>
+<!-- Unpaid Card: Bianca Umali -->
+<div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm flex flex-col gap-3 order-card" data-name="bianca umali batch 13 japan denim">
+<div class="flex items-start justify-between gap-2">
+<div class="flex items-center gap-3">
+<img class="w-11 h-11 rounded-full object-cover bg-surface-container-high" data-alt="Portrait photo of a young stylish woman looking over shoulder wearing a high waist denim jacket in vintage film grain lighting with warm earth tones" src="https://lh3.googleusercontent.com/aida-public/AB6AXuArGBlGL2CaiJ3Rf-PIEiF2Yi7PC07Ie0WJaQeqL5qYDraTVZA8f21gHmD6ISMeKY7ub7Sl7lxWFdA8ejwXWCS8heFe__aKEcnXmesxx_T9kNR_822aI2Mm_7pInVOeWoEyBHaH0pjkMkSWaPBWC_uw6326A7-PcmCjriXmvuBLg8CQD_PX4gbMdNH9_Jn9Is_UjbIjfhxJ0y7boL3cpgNgwmlYR76k3FjzuJF8cbIR"/>
+<div class="flex flex-col min-w-0">
+<span class="font-title-sm text-title-sm text-on-surface truncate">Bianca Umali</span>
+<span class="font-body-sm text-body-sm text-secondary truncate">@bianca_u • Batch #13 - Japan Denim</span>
+</div>
+</div>
+<span class="px-2.5 py-1 rounded-full bg-surface-container text-on-surface-variant font-label-sm text-label-sm">
+          Unpaid Mine
+        </span>
+</div>
+<div class="bg-surface-container-low rounded-lg p-3 flex justify-between items-center">
+<div class="flex flex-col">
+<span class="font-body-md text-body-md text-on-surface">2 Vintage Selvedge Denims</span>
+<span class="font-body-sm text-body-sm text-secondary">Awaiting proof of payment</span>
+</div>
+<span class="font-currency-md text-currency-md text-primary font-semibold">₱1,450</span>
+</div>
+<div class="flex items-center gap-2 pt-1">
+<button class="flex-1 py-2.5 px-3 rounded-lg bg-primary-container text-on-primary font-label-md text-label-md flex items-center justify-center gap-1.5 active:scale-95 transition-transform shadow-sm" onclick="openPaymentDrawer('TL-1045', 'Bianca Umali', '1450', 'Batch #13 - Japan Denim', 'J&T Express')">
+<span class="material-symbols-outlined text-[18px]">receipt_long</span>
+          Record Payment
+        </button>
+<button class="py-2.5 px-3 rounded-lg bg-secondary-fixed text-on-secondary-fixed font-label-md text-label-md flex items-center justify-center gap-1 active:scale-95 transition-transform" onclick="copyReminder('Bianca Umali', '₱1,450', 'Batch #13')">
+<span class="material-symbols-outlined text-[18px]">chat</span>
+          Remind FB
+        </button>
+</div>
+</div>
+</div>
+<!-- Cleared / Paid Orders Tab Container (Hidden by default) -->
+<div class="hidden flex-col gap-3.5" id="paid-list">
+<div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm flex flex-col gap-2.5">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2.5">
+<div class="w-9 h-9 rounded-full bg-secondary-fixed flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[18px]">verified</span>
+</div>
+<div>
+<h2 class="font-title-sm text-title-sm text-on-surface">Bea Alonzo (@bea_ukaylover)</h2>
+<span class="font-body-sm text-body-sm text-secondary">Batch #14 • Ref #902819284102</span>
+</div>
+</div>
+<span class="px-2.5 py-1 rounded-full bg-primary-fixed text-on-primary-fixed-variant font-label-sm text-label-sm">
+          Paid ₱2,100
+        </span>
+</div>
+<div class="flex items-center justify-between pt-2 text-secondary font-body-sm text-body-sm">
+<span>Cleared via GCash Express</span>
+<button class="text-primary font-medium hover:underline flex items-center gap-1" onclick="showToast('Official e-receipt copied to clipboard')">
+<span class="material-symbols-outlined text-[14px]">receipt</span> View Receipt
+        </button>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm flex flex-col gap-2.5">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2.5">
+<div class="w-9 h-9 rounded-full bg-secondary-fixed flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[18px]">verified</span>
+</div>
+<div>
+<h2 class="font-title-sm text-title-sm text-on-surface">Mark Santos (@marksantos_co)</h2>
+<span class="font-body-sm text-body-sm text-secondary">Batch #14 • Cash Meetup Manila</span>
+</div>
+</div>
+<span class="px-2.5 py-1 rounded-full bg-primary-fixed text-on-primary-fixed-variant font-label-sm text-label-sm">
+          Paid ₱3,450
+        </span>
+</div>
+<div class="flex items-center justify-between pt-2 text-secondary font-body-sm text-body-sm">
+<span>In-person collection confirmed</span>
+<span class="text-outline font-label-sm text-label-sm">Dispatched via Lalamove</span>
+</div>
+</div>
+</div>
+<!-- INTERACTIVE PAYMENT DRAWER / MODAL -->
+<div class="fixed inset-0 bg-inverse-surface/40 backdrop-blur-sm z-50 flex flex-col justify-end transition-opacity duration-300 opacity-0 pointer-events-none" id="payment-modal-backdrop">
+<div class="w-full bg-surface-container-lowest rounded-t-2xl shadow-2xl p-space-lg max-h-[795px] overflow-y-auto transform translate-y-full transition-transform duration-300 ease-out flex flex-col gap-4" id="payment-modal-content">
+<!-- Drawer Drag Handle & Close -->
+<div class="flex items-center justify-between">
+<div class="w-12 h-1.5 rounded-full bg-surface-container-high mx-auto -mr-2"></div>
+<button class="p-1 rounded-full text-secondary hover:bg-surface-container transition-colors" onclick="closePaymentDrawer()">
+<span class="material-symbols-outlined text-[22px]">close</span>
+</button>
+</div>
+<!-- Drawer Header -->
+<div class="flex flex-col gap-0.5">
+<h2 class="font-headline-md text-headline-md text-primary">Record Customer Payment</h2>
+<p class="font-body-sm text-body-sm text-secondary">Reconcile live stream mines and unlock packing slip</p>
+</div>
+<!-- Selected Order Information Card -->
+<div class="bg-surface-container-low rounded-xl p-3.5 flex items-center justify-between">
+<div class="flex flex-col">
+<div class="flex items-center gap-1.5">
+<span class="font-label-sm text-label-sm text-primary-container font-semibold" id="drawer-order-id">#TL-1042</span>
+<span class="text-outline">•</span>
+<span class="font-title-sm text-title-sm text-on-surface" id="drawer-customer-name">Angela Reyes</span>
+</div>
+<span class="font-body-sm text-body-sm text-secondary" id="drawer-batch-info">Batch #14 - Korean Knit</span>
+</div>
+<div class="text-right">
+<span class="font-label-sm text-label-sm text-secondary">Outstanding</span>
+<div class="font-currency-md text-currency-md text-error" id="drawer-balance-badge">₱1,970</div>
+</div>
+</div>
+<!-- Payment Method Selector (Segmented Radio) -->
+<div class="flex flex-col gap-1.5">
+<label class="font-label-md text-label-md text-on-surface">Payment Method</label>
+<div class="grid grid-cols-2 gap-2">
+<button class="py-2.5 px-3 rounded-lg flex items-center justify-center gap-2 bg-surface-container text-on-surface-variant font-label-md text-label-md transition-all" id="btn-method-cash" onclick="setPaymentMethod('Cash')" type="button">
+<span class="material-symbols-outlined text-[18px]">payments</span>
+            Cash
+          </button>
+<button class="py-2.5 px-3 rounded-lg flex items-center justify-center gap-2 bg-primary-container text-on-primary font-label-md text-label-md shadow-sm transition-all" id="btn-method-gcash" onclick="setPaymentMethod('GCash')" type="button">
+<span class="material-symbols-outlined text-[18px]">qr_code_2</span>
+            GCash Express
+          </button>
+</div>
+</div>
+<!-- Payment Amount Input with Presets -->
+<div class="flex flex-col gap-1.5">
+<div class="flex items-center justify-between">
+<label class="font-label-md text-label-md text-on-surface">Payment Amount</label>
+<span class="font-label-sm text-label-sm text-primary font-medium">Philippine Peso (PHP)</span>
+</div>
+<div class="relative">
+<span class="absolute left-3.5 top-1/2 -translate-y-1/2 font-headline-md text-headline-md text-secondary">₱</span>
+<input class="w-full pl-9 pr-3 py-2.5 rounded-lg bg-surface-container font-headline-md text-headline-md text-on-surface focus:outline-none focus:bg-surface-container-lowest focus:ring-2 focus:ring-primary-container transition-all" id="drawer-amount-input" max="1970" min="1" type="number" value="1970"/>
+</div>
+<!-- Quick Fill Amount Buttons -->
+<div class="flex items-center gap-2 mt-1">
+<button class="flex-1 py-1 px-2 rounded-md bg-secondary-fixed text-primary font-label-sm text-label-sm active:scale-95 transition-all text-center" onclick="setPaymentAmount(1970)" type="button">
+            Full: ₱1,970
+          </button>
+<button class="flex-1 py-1 px-2 rounded-md bg-surface-container text-on-surface-variant font-label-sm text-label-sm active:scale-95 transition-all text-center" onclick="setPaymentAmount(500)" type="button">
+            DP: ₱500
+          </button>
+<button class="flex-1 py-1 px-2 rounded-md bg-surface-container text-on-surface-variant font-label-sm text-label-sm active:scale-95 transition-all text-center" onclick="setPaymentAmount(1000)" type="button">
+            DP: ₱1,000
+          </button>
+</div>
+</div>
+<!-- Reference Number Input -->
+<div class="flex flex-col gap-1.5">
+<label class="font-label-md text-label-md text-on-surface">GCash Reference / Slip No.</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-outline text-[18px]">pin</span>
+<input class="w-full pl-9 pr-3 py-2 rounded-lg bg-surface-container font-body-md text-body-md text-on-surface placeholder:text-outline focus:outline-none focus:bg-surface-container-lowest focus:ring-2 focus:ring-primary-container transition-all" id="drawer-ref-input" placeholder="e.g. 9028 1928 4102" type="text"/>
+</div>
+</div>
+<!-- Date & Timestamp Indicator -->
+<div class="flex items-center justify-between py-1 px-3 rounded-lg bg-surface-container-low font-body-sm text-body-sm text-secondary">
+<span class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">schedule</span>
+          Timestamp
+        </span>
+<span class="text-on-surface font-medium">Nov 3, 2024 • 9:30 PM (PHT)</span>
+</div>
+<!-- Validation Note -->
+<div class="flex items-start gap-2 p-2.5 rounded-lg bg-secondary-fixed text-on-secondary-fixed-variant font-body-sm text-body-sm">
+<span class="material-symbols-outlined text-[18px] text-primary shrink-0 mt-0.5">verified_user</span>
+<span>Payment must be positive. Max allowable ₱1,970 to prevent accidental customer overpayment.</span>
+</div>
+<!-- Live Confirmation Preview Box (for FB Messenger) -->
+<div class="flex flex-col gap-1.5 p-3 rounded-xl bg-surface-container-low">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-secondary uppercase font-semibold">FB Messenger Auto-Receipt</span>
+<button class="text-primary hover:underline font-label-sm text-label-sm flex items-center gap-0.5" onclick="copyMessengerMessage()">
+<span class="material-symbols-outlined text-[14px]">content_copy</span>
+            Copy
+          </button>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface italic bg-surface-container-lowest p-2 rounded-lg shadow-sm" id="messenger-preview-text">
+          "Hi Angela! Received your ₱1,970 GCash payment for Order #TL-1042 (Batch #14). Your parcel is now queued for Lalamove dispatch tomorrow. Salamat! 🌿"
+        </p>
+</div>
+<!-- Drawer Actions -->
+<div class="flex flex-col gap-2 pt-2">
+<button class="w-full py-3 rounded-lg bg-primary-container text-on-primary font-headline-md text-title-sm flex items-center justify-center gap-2 active:scale-98 transition-transform shadow-md" onclick="confirmPayment()">
+<span class="material-symbols-outlined text-[20px]">check_circle</span>
+          Confirm & Save Payment
+        </button>
+<button class="w-full py-2.5 rounded-lg bg-surface-container text-on-surface font-label-md text-label-md flex items-center justify-center gap-1.5 active:scale-98 transition-transform" onclick="copyMessengerMessage()">
+<span class="material-symbols-outlined text-[18px]">chat</span>
+          Copy Payment Confirmation for FB Messenger
+        </button>
+</div>
+</div>
+</div>
+<!-- Toast Notification -->
+<div class="fixed bottom-20 left-1/2 -translate-x-1/2 bg-inverse-surface text-inverse-on-surface px-4 py-2.5 rounded-full font-label-md text-label-md shadow-xl flex items-center gap-2 z-50 pointer-events-none transition-all duration-300 opacity-0 translate-y-4" id="toast-pill">
+<span class="material-symbols-outlined text-primary-fixed-dim text-[18px]">check_circle</span>
+<span id="toast-message">Action confirmed</span>
+</div>
+</div>
+<script>
+  let activeMethod = 'GCash';
+  let activeOrder = {
+    id: 'TL-1042',
+    name: 'Angela Reyes',
+    balance: '1970',
+    batch: 'Batch #14 - Korean Knit',
+    courier: 'Lalamove'
+  };
+
+  function switchTab(tab) {
+    const unpaidTab = document.getElementById('tab-unpaid');
+    const paidTab = document.getElementById('tab-paid');
+    const unpaidList = document.getElementById('unpaid-list');
+    const paidList = document.getElementById('paid-list');
+
+    if (tab === 'unpaid') {
+      unpaidTab.className = "flex-1 py-2 px-3 rounded-lg font-label-md text-label-md flex items-center justify-center gap-2 bg-surface-container-lowest text-primary shadow-sm transition-all";
+      paidTab.className = "flex-1 py-2 px-3 rounded-lg font-label-md text-label-md flex items-center justify-center gap-2 text-secondary hover:text-primary transition-all";
+      unpaidList.classList.remove('hidden');
+      paidList.classList.add('hidden');
+    } else {
+      paidTab.className = "flex-1 py-2 px-3 rounded-lg font-label-md text-label-md flex items-center justify-center gap-2 bg-surface-container-lowest text-primary shadow-sm transition-all";
+      unpaidTab.className = "flex-1 py-2 px-3 rounded-lg font-label-md text-label-md flex items-center justify-center gap-2 text-secondary hover:text-primary transition-all";
+      paidList.classList.remove('hidden');
+      unpaidList.classList.add('hidden');
+    }
+  }
+
+  function filterList() {
+    const val = document.getElementById('search-input').value.toLowerCase();
+    const cards = document.querySelectorAll('.order-card');
+    cards.forEach(card => {
+      const match = card.getAttribute('data-name') || '';
+      card.style.display = match.toLowerCase().includes(val) ? 'flex' : 'none';
+    });
+  }
+
+  document.getElementById('search-input').addEventListener('input', filterList);
+
+  function openPaymentDrawer(orderId, name, balance, batch, courier) {
+    activeOrder = { id: orderId, name, balance, batch, courier };
+    
+    document.getElementById('drawer-order-id').innerText = '#' + orderId;
+    document.getElementById('drawer-customer-name').innerText = name;
+    document.getElementById('drawer-balance-badge').innerText = '₱' + balance;
+    document.getElementById('drawer-batch-info').innerText = batch;
+    
+    const input = document.getElementById('drawer-amount-input');
+    input.value = balance;
+    input.max = balance;
+
+    updateMessengerPreview();
+
+    const backdrop = document.getElementById('payment-modal-backdrop');
+    const content = document.getElementById('payment-modal-content');
+    
+    backdrop.classList.remove('pointer-events-none');
+    backdrop.classList.remove('opacity-0');
+    content.classList.remove('translate-y-full');
+  }
+
+  function closePaymentDrawer() {
+    const backdrop = document.getElementById('payment-modal-backdrop');
+    const content = document.getElementById('payment-modal-content');
+    
+    backdrop.classList.add('opacity-0');
+    content.classList.add('translate-y-full');
+    backdrop.classList.add('pointer-events-none');
+  }
+
+  function setPaymentMethod(method) {
+    activeMethod = method;
+    const btnCash = document.getElementById('btn-method-cash');
+    const btnGCash = document.getElementById('btn-method-gcash');
+
+    if (method === 'Cash') {
+      btnCash.className = "py-2.5 px-3 rounded-lg flex items-center justify-center gap-2 bg-primary-container text-on-primary font-label-md text-label-md shadow-sm transition-all";
+      btnGCash.className = "py-2.5 px-3 rounded-lg flex items-center justify-center gap-2 bg-surface-container text-on-surface-variant font-label-md text-label-md transition-all";
+    } else {
+      btnGCash.className = "py-2.5 px-3 rounded-lg flex items-center justify-center gap-2 bg-primary-container text-on-primary font-label-md text-label-md shadow-sm transition-all";
+      btnCash.className = "py-2.5 px-3 rounded-lg flex items-center justify-center gap-2 bg-surface-container text-on-surface-variant font-label-md text-label-md transition-all";
+    }
+    updateMessengerPreview();
+  }
+
+  function setPaymentAmount(amt) {
+    const input = document.getElementById('drawer-amount-input');
+    input.value = amt;
+    updateMessengerPreview();
+  }
+
+  document.getElementById('drawer-amount-input').addEventListener('input', function() {
+    const maxVal = parseFloat(activeOrder.balance);
+    if (parseFloat(this.value) > maxVal) {
+      this.value = maxVal;
+    }
+    updateMessengerPreview();
+  });
+
+  function updateMessengerPreview() {
+    const amt = document.getElementById('drawer-amount-input').value || activeOrder.balance;
+    const msg = `Hi ${activeOrder.name.split(' ')[0]}! Received your ₱${amt} ${activeMethod} payment for Order #${activeOrder.id} (${activeOrder.batch}). Your parcel is now queued for ${activeOrder.courier || 'Lalamove'} dispatch tomorrow. Salamat! 🌿`;
+    document.getElementById('messenger-preview-text').innerText = `"${msg}"`;
+  }
+
+  function confirmPayment() {
+    const amt = document.getElementById('drawer-amount-input').value;
+    closePaymentDrawer();
+    showToast(`Payment of ₱${amt} verified! Packed slip generated.`);
+  }
+
+  function copyMessengerMessage() {
+    const text = document.getElementById('messenger-preview-text').innerText.replace(/^"|"$/g, '');
+    navigator.clipboard?.writeText(text);
+    showToast("FB Messenger confirmation copied!");
+  }
+
+  function copyReminder(name, amount, batch) {
+    const text = `Hi ${name}! Friendly reminder for your mined pieces from ${batch} totaling ${amount}. Kindly send GCash slip tonight to secure your parcel before tomorrow's dispatch batch. Salamat! 💛`;
+    navigator.clipboard?.writeText(text);
+    showToast(`Reminder text for ${name} copied!`);
+  }
+
+  function passToSteal(name, item) {
+    showToast(`${item} passed to next waitlist miner for ${name}!`);
+  }
+
+  function showToast(msg) {
+    const toast = document.getElementById('toast-pill');
+    document.getElementById('toast-message').innerText = msg;
+    toast.classList.remove('opacity-0', 'translate-y-4');
+    setTimeout(() => {
+      toast.classList.add('opacity-0', 'translate-y-4');
+    }, 2800);
+  }
+</script></main><nav class="fixed bottom-0 w-full z-50 pb-safe bg-surface/85 backdrop-blur-xl shadow-[0_-2px_12px_rgba(23,76,60,0.06)]" data-active-classes="text-primary font-label-md"><div class="flex justify-between items-center h-16 px-space-xs"><a class="flex-1 min-w-[48px] min-h-[44px] flex flex-col items-center justify-center gap-1 text-on-surface-variant transition-colors" data-path="dashboard" href="/ui/dashboard.html"><span class="material-symbols-outlined text-[20px]">space_dashboard</span><span class="font-label-sm text-label-sm">Dashboard</span></a><a class="flex-1 min-w-[48px] min-h-[44px] flex flex-col items-center justify-center gap-1 text-on-surface-variant transition-colors" data-path="batches" href="/ui/batches.html"><span class="material-symbols-outlined text-[20px]">view_timeline</span><span class="font-label-sm text-label-sm">Batches</span></a><a class="flex-1 min-w-[48px] min-h-[44px] flex flex-col items-center justify-center gap-1 text-on-surface-variant transition-colors" data-path="customers" href="/ui/customers.html"><span class="material-symbols-outlined text-[20px]">groups</span><span class="font-label-sm text-label-sm">Customers</span></a><a aria-current="page" class="flex-1 min-w-[48px] min-h-[44px] flex flex-col items-center justify-center gap-1 transition-colors text-primary font-label-md" data-path="payments" href="/ui/payments.html"><span class="material-symbols-outlined text-[20px]">payments</span><span class="font-label-sm text-label-sm">Payments</span></a><a class="flex-1 min-w-[48px] min-h-[44px] flex flex-col items-center justify-center gap-1 text-on-surface-variant transition-colors" data-path="delivery" href="/ui/delivery.html"><span class="material-symbols-outlined text-[20px]">local_shipping</span><span class="font-label-sm text-label-sm">Delivery</span></a><a class="flex-1 min-w-[48px] min-h-[44px] flex flex-col items-center justify-center gap-1 text-on-surface-variant transition-colors" data-path="settings" href="/ui/settings.html"><span class="material-symbols-outlined text-[20px]">settings</span><span class="font-label-sm text-label-sm">Settings</span></a></div></nav></body></html>
